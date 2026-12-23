@@ -1,0 +1,6 @@
+html { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.65; }
+body { margin: 0; padding: 1.5rem; }
+main { max-width: 48rem; margin: 0 auto; overflow-wrap: break-word; }
+h1 { line-height: 1.3; font-size: clamp(1.65rem, 4vw, 2.25rem); }
+h2 { font-size: 1.25rem; margin-top: 1.75rem; }
+a { text-underline-offset: 0.15em; }
